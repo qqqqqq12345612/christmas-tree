@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="定制一棵会旋转、变色的粒子圣诞树，把相识的日子和祝福送给朋友。">
+<meta name="theme-color" content="#080713">
+<title>相识的第几天 · 圣诞贺卡</title>
+<!--
+Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+<style>
+@font-face{font-family:'Great Vibes';font-weight:400;font-style:normal;src:url(data:font/woff2;base64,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) format('woff2');font-display:swap}
+:root{color-scheme:dark;--gold:#f9deb0;--muted:#b9a9b6;--line:#edd6b338}
+*{box-sizing:border-box}
+body{margin:0;background:#080713;color:var(--gold);font-family:"Microsoft YaHei",system-ui,sans-serif}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.stage{min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;max-width:1300px;margin:auto;padding:clamp(19px,4vw,55px);isolation:isolate}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+header,footer{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-size:.76rem;letter-spacing:.23em;color:var(--muted)}
+.brand span{color:var(--gold);margin-right:.65em}
+button{color:inherit;border:1px solid var(--line);border-radius:50px;background:#151020aa;padding:.65em 1.04em;min-height:42px}
+button:hover{background:#3a263c;border-color:#edd6b384}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #f9deb0;outline-offset:3px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+main{display:grid;grid-template-columns:1fr 1.07fr;align-items:center;padding:1.2rem 0}
+.copy{text-align:center;min-width:0;padding:1.2rem .2rem}
+h1{font:400 clamp(2.85rem,5.3vw,5.35rem)/1.08 "Great Vibes","Edwardian Script ITC","Segoe Script","URW Chancery L",cursive;margin:0 0 .45em;text-shadow:0 0 29px #f5ad6570}
+.date{margin:0 0 .65rem;color:var(--muted);letter-spacing:.17em;font-size:clamp(.72rem,1.1vw,.87rem)}
+.counter{display:flex;align-items:baseline;justify-content:center;gap:clamp(5px,1.2vw,19px);white-space:nowrap;font-family:Georgia,serif;font-variant-numeric:tabular-nums}
+.counter b{font-size:clamp(1.23rem,2.35vw,2.25rem);font-weight:400}
+.counter span:first-child b{font-size:clamp(2.35rem,4.75vw,4.85rem)}
+.counter small{font: .71rem "Microsoft YaHei",sans-serif;margin-left:.24em;color:var(--muted)}
+.rule{width:155px;height:1px;background:linear-gradient(90deg,transparent,#e4bc845e,transparent);margin:1.05rem auto 1.35rem}
+h2{font:600 clamp(1.26rem,2.35vw,2.05rem)/1.5 "KaiTi","Songti SC",serif;letter-spacing:.12em;margin:0;overflow-wrap:anywhere}
+#wish,.letter{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8}
+#wish{margin:.48rem auto 0;max-width:30em;color:#e5d9d6;font:clamp(.88rem,1.4vw,1.13rem)/1.72 "Microsoft YaHei",sans-serif}
+.tree{position:relative;aspect-ratio:1/1.04;max-height:72svh;width:100%;touch-action:pan-y}
+canvas#tree{width:100%;height:100%;display:block}
+#star{position:absolute;top:9%;left:50%;translate:-50% -50%;padding:0;width:55px;height:55px;background:none;border-color:transparent}
+#star:hover{border-color:#fadc9977}
+footer{color:var(--muted);font-size:.75rem}
+footer p{margin:0}
+footer button{font-size:.76rem}
+dialog{width:min(92vw,460px);max-height:90svh;overflow:auto;background:linear-gradient(150deg,#241724,#100f1d);color:var(--gold);border:1px solid var(--line);border-radius:23px;padding:25px;box-shadow:0 20px 85px #0009}
+dialog::backdrop{background:#05050cbb;backdrop-filter:blur(6px)}
+dialog h2{margin-bottom:14px}
+form{display:grid;gap:13px}
+label{display:grid;gap:6px;color:#e3d0d4;font-size:.84rem}
+input,textarea{width:100%;min-width:0;background:#100d1888;border:1px solid var(--line);border-radius:9px;color:#fff0e2;padding:9px 10px}
+textarea{resize:vertical}
+.datefields{display:grid;grid-template-columns:1fr .7fr;gap:10px}
+.primary{background:#f2d3a1;color:#2d1d22;border-color:transparent}
+.primary:hover{background:#ffe4ba}
+#status{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);margin:0;z-index:2;padding:.6em 1em;border-radius:2rem;background:#2b1b30;color:#ffe3b5;font-size:.82rem}
+#status:empty{display:none}
+[hidden]{display:none!important}
+@media(max-width:700px){.stage{padding:15px 15px 20px;grid-template-rows:auto 1fr auto}main{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;padding:.5rem 0 0}.copy{padding:.55rem 0 0}.tree{width:min(100%,390px);height:clamp(235px,43svh,402px);margin:auto;aspect-ratio:auto}h1{margin-bottom:.27em}.rule{margin:.55rem auto .7rem}footer{justify-content:center;flex-wrap:wrap;text-align:center;gap:4px 10px}.brand{letter-spacing:.1em}header button{font-size:.77rem;padding:.51em .8em}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="stage">
+<header><div class="brand"><span aria-hidden="true">✦</span>一封圣诞贺卡</div><div class="actions"><button id="edit" type="button">定制贺卡</button><button id="copyLink" type="button">复制专属链接</button></div></header>
+<main>
+<section class="copy">
+<h1>Merry Christmas</h1>
+<p class="date" id="since"></p>
+<div class="counter" aria-label="相识时长"><span><b id="days">0</b><small>天</small></span><span><b id="hours">00</b><small>时</small></span><span><b id="minutes">00</b><small>分</small></span><span><b id="seconds">00</b><small>秒</small></span></div>
+<div class="rule"></div><h2 id="greeting"></h2><p id="wish"></p>
+</section>
+<div class="tree" id="treeArea"><canvas id="tree" aria-hidden="true"></canvas><button id="star" type="button" aria-label="打开树顶星星里的祝福" title="星星里藏了一封信"></button></div>
+</main>
+<footer><p>拖动旋转树 · 点亮树顶的星星</p><div class="actions"><button id="color" type="button">配色：流光</button><button id="motion" type="button" aria-pressed="false">暂停动效</button><button type="button" id="share">保存 HTML</button></div></footer>
+</div>
+<dialog id="editor"><h2>写给你的朋友</h2>
+<form id="form">
+<label>朋友的昵称<input id="friend" maxlength="20" required></label>
+<div class="datefields"><label>相识日期<input type="date" id="day" min="1900-01-01" required></label><label>时间<input type="time" id="time" required></label></div>
+<label>圣诞祝福<textarea id="message" maxlength="110" rows="2" required></textarea></label>
+<label>藏进星星的悄悄话<textarea id="secret" maxlength="260" rows="3" required></textarea></label>
+<div class="actions"><button type="submit" class="primary">应用到贺卡</button><button type="button" id="cancel">取消</button></div>
+</form></dialog>
+<dialog id="letter"><h2>星星里的悄悄话</h2><p id="letterText" class="letter"></p><form method="dialog"><button class="primary">收下祝福</button></form></dialog>
+<dialog id="linkDialog"><h2>专属贺卡链接</h2><p>把链接发给朋友，点开就能看到你写的贺卡。</p><form method="dialog"><label>专属链接<input type="url" readonly id="linkValue"></label><button class="primary">完成</button></form></dialog>
+<p id="status" role="status"></p>
+<script id="gift" type="application/json">null</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const storageKey = "christmas-friendship-v1";
+const defaults = {friend:"我的朋友",day:"2024-12-25",time:"00:00",message:"愿这个冬天，你有人惦记，也有好消息等着你。",secret:"谢谢你，让那些再普通不过的日子，也变成了我想记住的日子。下一个圣诞，也一起过吧。"};
+const embedded = JSON.parse($("gift").textContent);
+const online = /^https?:$/.test(location.protocol);
+const limits = {friend:20,day:10,time:5,message:110,secret:260};
+const fields = Object.keys(limits);
+function readLink() {
+  const hash = new URLSearchParams(location.hash.slice(1));
+  const data = Object.fromEntries(fields.map(key => [key,hash.get(key)]));
+  if (fields.some(key => !data[key] || data[key].length > limits[key])) return null;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(data.day) || !/^([01]\d|2[0-3]):[0-5]\d$/.test(data.time)) return null;
+  const instant = new Date(data.day + "T" + data.time + ":00+08:00").getTime();
+  if (!Number.isFinite(instant) || new Date(instant+28800000).toISOString().slice(0,10)!==data.day) return null;
+  return data;
+}
+const linked = online ? readLink() : null;
+let saved;
+try { if (!embedded && !linked) saved = JSON.parse(localStorage.getItem(storageKey)); } catch {}
+let card = {...defaults,...(embedded || linked || saved)};
+let demo = !embedded && !linked && !saved;
+let copyAfterEdit = false;
+const stamp = value => new Date(value.day + "T" + value.time + ":00+08:00").getTime();
+const beijingToday = () => new Date(Date.now() + 28800000).toISOString().slice(0,10);
+let epoch, lastSecond, statusTimer;
+function updateClock() {
+  const total = Math.max(0,Math.floor((Date.now()-epoch)/1000));
+  if (total === lastSecond) return;
+  lastSecond = total;
+  $("days").textContent = Math.floor(total/86400).toLocaleString("zh-CN");
+  $("hours").textContent = String(Math.floor(total/3600)%24).padStart(2,"0");
+  $("minutes").textContent = String(Math.floor(total/60)%60).padStart(2,"0");
+  $("seconds").textContent = String(total%60).padStart(2,"0");
+}
+function renderCard() {
+  epoch = stamp(card);
+  const [year,month,day] = card.day.split("-").map(Number);
+  $("since").textContent = (demo ? "示例 · " : "") + "自 " + year + " 年 " + month + " 月 " + day + " 日 · 我们已相识";
+  $("greeting").textContent = card.friend + "，圣诞快乐";
+  $("wish").textContent = card.message;
+  $("letterText").textContent = card.secret;
+  updateClock();
+}
+function notify(message) {
+  clearTimeout(statusTimer);
+  $("status").textContent = message;
+  statusTimer = setTimeout(()=>$("status").textContent="",3600);
+}
+function openEditor() {
+  for (const field of Object.keys(defaults)) { $(field).value = card[field]; $(field).setCustomValidity(""); }
+  $("day").max = beijingToday();
+  $("editor").showModal();
+}
+$("edit").onclick = () => { copyAfterEdit = false; openEditor(); };
+$("cancel").onclick = ()=>$("editor").close();
+$("form").oninput = () => { for (const field of Object.keys(defaults)) $(field).setCustomValidity(""); };
+$("form").onsubmit = event => {
+  event.preventDefault();
+  const next = {};
+  for (const field of Object.keys(defaults)) {
+    const input = $(field);
+    next[field] = input.value.trim();
+    if (!next[field]) { input.setCustomValidity("请填写这一项。"); input.reportValidity(); return; }
+  }
+  if (!Number.isFinite(stamp(next)) || stamp(next) > Date.now()) {
+    $("time").setCustomValidity("相识日期和时间须早于或等于当前北京时间。");
+    $("time").reportValidity();
+    return;
+  }
+  card = next;
+  demo = false;
+  if (!embedded && !linked) { try { localStorage.setItem(storageKey,JSON.stringify(card)); } catch {} }
+  renderCard();
+  $("editor").close();
+  if (copyAfterEdit) {
+    copyAfterEdit = false;
+    copyGiftLink();
+  } else {
+    notify("已更新贺卡");
+  }
+};
+$("share").onclick = () => {
+  if (demo) { openEditor(); return; }
+  const html = document.documentElement.cloneNode(true);
+  html.querySelector("#gift").textContent = JSON.stringify(card).replace(/</g,"\\u003c");
+  html.querySelectorAll("dialog[open]").forEach(dialog=>dialog.removeAttribute("open"));
+  html.querySelector("#status").textContent = "";
+  html.querySelector("#motion").textContent = "暂停动效";
+  html.querySelector("#motion").setAttribute("aria-pressed","false");
+  html.querySelector("#color").textContent = "配色：流光";
+  const file = new Blob(["<!doctype html>\n",html.outerHTML],{type:"text/html;charset=utf-8"});
+  const url = URL.createObjectURL(file);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "圣诞贺卡 · " + card.friend.replace(/[<>:"/\\|?*\x00-\x1f]/g,"_") + ".html";
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+  notify("已生成专属 HTML，可以作为文件发给朋友");
+};
+async function copyGiftLink() {
+  const url = new URL(location.href);
+  url.hash = new URLSearchParams(fields.map(key => [key,card[key]])).toString();
+  try {
+    await navigator.clipboard.writeText(url.href);
+    notify("已复制专属链接");
+  } catch {
+    $("linkValue").value = url.href;
+    $("linkDialog").showModal();
+    $("linkValue").select();
+  }
+}
+$("copyLink").hidden = !online;
+$("copyLink").onclick = () => {
+  if (demo) { copyAfterEdit = true; openEditor(); return; }
+  copyGiftLink();
+};
+renderCard();
+setInterval(updateClock,200);
+</script>
+<script>
+const sky = $("sky"), tree = $("tree"), area = $("treeArea");
+const bg = sky.getContext("2d"), ctx = tree.getContext("2d");
+const tau = Math.PI*2;
+const palettes = [{name:"烛金",rgb:[255,180,115]},{name:"玫瑰",rgb:[255,109,185]},{name:"冰蓝",rgb:[112,186,255]},{name:"薄荷",rgb:[93,245,219]}];
+let color = -1, paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let width,height,sw,sh,dragStart,dragX=0,angle=0,time=0,lastFrame=0,needsDraw=true;
+let burst = 0;
+const random = Math.random;
+const stars = Array.from({length:290},()=>[random(),random(),random(),random()*tau]);
+const baseLights = Array.from({length:980},(_,i)=>({
+  h:.965+random()*.037,a:i/980*tau,r:.94+random()*.075,
+  s:random(),phase:random()*tau,dy:(random()-.5)*.026
+}));
+function cloud(count, make) { return Array.from({length:count},make); }
+const branches = cloud(3200,(_,i)=>{
+  const h = Math.pow((i+.5)/3200,.76);
+  return {h,a:h*tau*5.9+(random()-.5)*.22,r:.96+(random()-.5)*.15,s:random(),phase:random()*tau,dy:(random()-.5)*.051};
+});
+const needles = cloud(2200,()=>{
+  const h = Math.pow(random(),.62);
+  return {h,a:random()*tau,r:Math.sqrt(random())*.99,s:random()*.8,phase:random()*tau,dy:0};
+});
+const dust = cloud(320,()=>[random()*tau,Math.sqrt(random()),random(),random()*tau]);
+function resize() {
+  const dpr = Math.min(devicePixelRatio||1,2);
+  sw = innerWidth; sh = innerHeight;
+  width = area.clientWidth; height = area.clientHeight;
+  for (const [canvas,context,w,h] of [[sky,bg,sw,sh],[tree,ctx,width,height]]) {
+    canvas.width = Math.round(w*dpr);
+    canvas.height = Math.round(h*dpr);
+    context.setTransform(dpr,0,0,dpr,0,0);
+  }
+  needsDraw = true;
+}
+new ResizeObserver(resize).observe(area);
+addEventListener("resize",resize);
+resize();
+function tint(rgb,alpha) { return "rgba("+rgb.join(",")+","+alpha+")"; }
+function haze(context,x,y,r,rgb,alpha) {
+  const gradient = context.createRadialGradient(x,y,0,x,y,r);
+  gradient.addColorStop(0,tint(rgb,alpha));
+  gradient.addColorStop(1,tint(rgb,0));
+  context.fillStyle=gradient;
+  context.fillRect(x-r,y-r,r*2,r*2);
+}
+function sparkle(context,x,y,size,alpha,rgb) {
+  context.fillStyle=tint(rgb,alpha*.26);
+  context.fillRect(x-size,y-.4,size*2,.8);
+  context.fillRect(x-.4,y-size,.8,size*2);
+  context.fillStyle=tint(rgb,alpha);
+  context.fillRect(x-.67,y-.67,1.34,1.34);
+}
+function paintSky(rgb) {
+  bg.clearRect(0,0,sw,sh);
+  const rect = area.getBoundingClientRect();
+  haze(bg,rect.left+rect.width/2,rect.top+rect.height*.63,Math.max(sw*.35,260),rgb,.095);
+  haze(bg,sw*.05,sh*.08,Math.max(sw*.55,220),[99,76,156],.12);
+  for (const [u,v,s,p] of stars) {
+    const x=u*sw, y=v*sh, glow=.28+.21*Math.sin(time*1.3+p);
+    if(s>.973) sparkle(bg,x,y,2+s*3,glow,[255,225,188]);
+    else {
+      bg.fillStyle=tint([225,212,244],glow*(.22+s*.62));
+      bg.fillRect(x,y,.55+s*1.25,.55+s*1.25);
+    }
+  }
+}
+function paintTree(rgb) {
+  ctx.clearRect(0,0,width,height);
+  const cx=width/2, top=height*.13, length=height*.69;
+  const radius=Math.min(width*.32,height*.345), tilt=.29;
+  const a0=angle+time*.54;
+  function project(h,a,r,dy=0) {
+    const spread=radius*Math.pow(h,.96)*r;
+    const z=Math.sin(a)*spread;
+    return [cx+Math.cos(a)*spread,top+h*length+z*tilt+dy*length,z/radius];
+  }
+  ctx.globalCompositeOperation="source-over";
+  haze(ctx,cx,top+length*.79,radius*1.5,rgb,.11);
+  haze(ctx,cx,top+length,radius*1.15,rgb,.09);
+  ctx.globalCompositeOperation="lighter";
+  for(const [a,r,s,p] of dust) {
+    const x=cx+Math.cos(a)*radius*1.57*r;
+    const y=top+length+Math.sin(a)*radius*.47*r;
+    ctx.fillStyle=tint(rgb,(.07+.1*s)*(.7+.3*Math.sin(time+p)));
+    ctx.fillRect(x,y,s+0.5,s+0.5);
+  }
+  function particles(points,bright) {
+    for (const point of points) {
+      const [x,y,z]=project(point.h,point.a+a0,point.r,point.dy);
+      const pulse=.57+.43*Math.sin(time*(1.6+point.s)+point.phase);
+      const opacity=(.62+.38*z)*(.26+.74*pulse);
+      const size=(.5+point.s*point.s*2.05)*Math.min(1.45,Math.max(.72,radius/135));
+      if (bright && point.s>.89) {
+        ctx.fillStyle=tint(rgb,opacity*.14);
+        ctx.fillRect(x-size*1.6,y-size*1.6,size*3.2,size*3.2);
+      }
+      ctx.fillStyle=tint(bright&&point.s>.76?[255,216,186]:rgb,opacity*(bright?.98:.53));
+      ctx.fillRect(x-size/2,y-size/2,size,size);
+      if (point.s>.977 && pulse>.75) sparkle(ctx,x,y,size*2.4,opacity*.78,[255,232,194]);
+    }
+  }
+  particles(needles,false);
+  for(let layer=0;layer<3;layer++) {
+    ctx.beginPath();
+    for(let i=0;i<=420;i++){
+      const h=i/420;
+      const [x,y]=project(h,h*tau*5.9+a0,1,(layer-1)*.011);
+      if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+    }
+    ctx.lineWidth=layer===1?1.35:.62;
+    ctx.strokeStyle=tint(rgb,layer===1?.58:.24);
+    ctx.stroke();
+  }
+  particles(branches,true);
+  particles(baseLights,true);
+  const sy=height*.09, starSize=Math.max(11,Math.min(21,height*.041));
+  haze(ctx,cx,sy,Math.min(starSize*3,sy),[255,176,79],.37);
+  ctx.globalCompositeOperation="source-over";
+  ctx.beginPath();
+  for(let i=0;i<10;i++){
+    const a=i*Math.PI/5-Math.PI/2, r=starSize*(i%2?.44:1);
+    const x=cx+Math.cos(a)*r,y=sy+Math.sin(a)*r;
+    if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+  }
+  ctx.closePath();
+  const gold=ctx.createLinearGradient(cx-starSize,sy-starSize,cx+starSize,sy+starSize);
+  gold.addColorStop(0,"#fffced");gold.addColorStop(.55,"#ffe4a0");gold.addColorStop(1,"#e7a355");
+  ctx.fillStyle=gold;ctx.fill();
+  if(burst>0) {
+    for(const [u,v,s,p] of dust.slice(0,62)) {
+      const progress=1-burst/1.15;
+      sparkle(ctx,cx+Math.cos(u)*radius*progress*(.5+v),sy+Math.sin(u)*radius*progress*(.5+v),2+s*3,Math.min(1,burst),[255,225,155]);
+    }
+  }
+}
+function frame(now) {
+  const dt=Math.min(.05,(now-lastFrame)/1000);
+  lastFrame=now;
+  if (!paused) { time+=dt; burst=Math.max(0,burst-dt); }
+  if (!paused || needsDraw) {
+    const step=time/5.3, index=Math.floor(step)%palettes.length;
+    const blend=Math.min(1,Math.max(0,(step%1-.55)/.45));
+    const rgb=color<0?palettes[index].rgb.map((channel,i)=>Math.round(channel*(1-blend)+palettes[(index+1)%palettes.length].rgb[i]*blend)):palettes[color].rgb;
+    paintSky(rgb);
+    paintTree(rgb);
+    needsDraw=false;
+  }
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+area.onpointerdown = event => {
+  if(event.target===$("star") || event.button!==0) return;
+  dragStart=event.clientX; dragX=angle;
+  area.setPointerCapture(event.pointerId);
+};
+area.onpointermove = event => {
+  if(dragStart===undefined) return;
+  angle=dragX+(event.clientX-dragStart)*.016;
+  needsDraw=true;
+};
+area.onlostpointercapture = ()=>{ dragStart=undefined; };
+$("color").onclick = () => {
+  color = color === palettes.length-1 ? -1 : color+1;
+  $("color").textContent = "配色："+(color<0?"流光":palettes[color].name);
+  needsDraw=true;
+};
+function updateMotionButton() {
+  $("motion").setAttribute("aria-pressed",String(paused));
+  $("motion").textContent = paused?"播放动效":"暂停动效";
+}
+$("motion").onclick = () => { paused=!paused; updateMotionButton(); needsDraw=true; };
+updateMotionButton();
+$("star").onclick = () => {
+  if (!paused) burst=1.15;
+  $("letter").showModal();
+};
+</script>
+</body></html>
